@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UFE Model United Nations</title>
+<meta name="description" content="UFE Model United Nations — watch the video, apply now, and see the council date: 10 December 2026.">
+<meta name="theme-color" content="#060a6e">
+<link rel="icon" href="assets/logo.jpg">
+<meta property="og:title" content="UFE Model United Nations">
+<meta property="og:description" content="Apply now. Councils on 10 December 2026.">
+<meta property="og:image" content="assets/logo.jpg">
+<style>
+  :root{
+    --navy:#060a6e;
+    --navy-deep:#03053f;
+    --blue:#1a2cff;
+    --sky:#6f8bff;
+    --white:#ffffff;
+    --muted:#b9c2ff;
+    --card:rgba(255,255,255,.07);
+    --line:rgba(255,255,255,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    color:var(--white);
+    background:
+      radial-gradient(900px 500px at 85% -10%,rgba(60,90,255,.45),transparent 60%),
+      radial-gradient(700px 500px at -10% 40%,rgba(30,50,255,.35),transparent 60%),
+      var(--navy);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:10;background:rgba(6,10,110,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;text-decoration:none}
+  .brand img{width:38px;height:38px;border-radius:50%}
+  .nav-btn{background:var(--white);color:var(--navy);font-weight:800;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:.85rem;transition:transform .15s}
+  .nav-btn:hover{transform:translateY(-2px)}
+
+  /* HERO */
+  .hero{padding:48px 0 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .tag{display:inline-block;border:1px solid var(--line);background:var(--card);padding:6px 14px;border-radius:999px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+  h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;font-weight:900;letter-spacing:-.02em;text-transform:uppercase}
+  h1 span{color:var(--sky)}
+  .lead{margin:20px 0 28px;color:var(--muted);font-size:1.1rem;line-height:1.6;max-width:520px}
+  .cta{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:999px;font-weight:800;font-size:1rem;text-decoration:none;transition:transform .15s, box-shadow .15s}
+  .btn-primary{background:var(--white);color:var(--navy);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(26,44,255,.6)}
+  .btn-ghost{border:2px solid var(--line);color:var(--white)}
+  .btn-ghost:hover{border-color:var(--white)}
+
+  /* VIDEO */
+  .video-side{display:flex;justify-content:center}
+  .phone{
+    width:min(340px,100%);
+    aspect-ratio:9/16;
+    border-radius:28px;
+    padding:8px;
+    background:linear-gradient(160deg,#4a5fff,#0a1090);
+    box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px var(--line);
+  }
+  .phone video{width:100%;height:100%;border-radius:21px;background:#000;object-fit:cover;display:block}
+
+  /* DETAILS */
+  section{padding:40px 0}
+  h2{font-size:clamp(1.6rem,3.5vw,2.2rem);text-transform:uppercase;font-weight:900;letter-spacing:.02em;margin-bottom:22px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+  .card h3{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .date{font-size:clamp(2rem,5vw,3rem);font-weight:900;line-height:1.05}
+  .date small{display:block;font-size:1rem;font-weight:600;color:var(--sky);margin-top:6px;letter-spacing:.04em}
+  .count{display:flex;gap:12px;margin-top:18px}
+  .count div{flex:1;background:rgba(0,0,0,.25);border-radius:14px;padding:12px 4px;text-align:center}
+  .count b{display:block;font-size:1.7rem;font-weight:900}
+  .count span{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .card p{color:var(--muted);line-height:1.6;margin-bottom:18px}
+
+  /* FOOTER */
+  .apply-band{margin:30px 0 0;text-align:center;padding:56px 20px;border-radius:28px;background:linear-gradient(135deg,#1a2cff,#0a1090);border:1px solid var(--line)}
+  .apply-band h2{margin-bottom:10px}
+  .apply-band p{color:var(--muted);margin-bottom:24px}
+  footer{text-align:center;color:var(--muted);padding:40px 20px 50px;font-size:.85rem}
+  footer img{width:70px;height:70px;border-radius:50%;margin-bottom:12px}
+
+  @media (max-width:820px){
+    .hero{grid-template-columns:1fr;gap:30px;padding-top:30px;text-align:center}
+    .lead{margin-left:auto;margin-right:auto}
+    .cta{justify-content:center}
+    .video-side{order:-1}
+    .grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.jpg" alt="UFE MUN logo"> UFE MUN</a>
+    <a class="nav-btn" href="https://forms.gle/eVwdC2tukChSpW9DA" target="_blank" rel="noopener">Apply Now</a>
+  </div>
+</nav>
+
+<main id="top" class="wrap">
+  <header class="hero">
+    <div>
+      <span class="tag">UFE · Model United Nations</span>
+      <h1>Model <span>United</span> Nations</h1>
+      <p class="lead">Debate global issues, represent nations, and find your voice. Watch the video, then secure your seat in the councils.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://forms.gle/eVwdC2tukChSpW9DA" target="_blank" rel="noopener">Apply Now →</a>
+        <a class="btn btn-ghost" href="#councils">Councils Date</a>
+      </div>
+    </div>
+
+    <div class="video-side">
+      <div class="phone">
+        <video id="mv" src="assets/mun-video.mp4" poster="assets/poster.jpg"
+               autoplay muted loop playsinline controls preload="auto"></video>
+      </div>
+    </div>
+  </header>
+
+  <section id="councils">
+    <h2>Councils</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Councils Date</h3>
+        <div class="date">10 / 12 / 2026<small>Thursday · 10 December 2026</small></div>
+        <div class="count" id="count" aria-live="off">
+          <div><b id="d">--</b><span>Days</span></div>
+          <div><b id="h">--</b><span>Hours</span></div>
+          <div><b id="m">--</b><span>Min</span></div>
+          <div><b id="s">--</b><span>Sec</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Apply</h3>
+        <p>Applications are open. Fill in the form to register for the UFE Model United Nations councils.</p>
+        <a class="btn btn-primary" href="https://forms.gle/eVwdC2tukChSpW9DA" target="_blank" rel="noopener">Open Application Form →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="apply-band">
+    <h2>Ready to join?</h2>
+    <p>Seats are limited. Apply before the councils begin.</p>
+    <a class="btn btn-primary" href="https://forms.gle/eVwdC2tukChSpW9DA" target="_blank" rel="noopener">Apply Now →</a>
+  </div>
+</main>
+
+<footer>
+  <img src="assets/logo.jpg" alt="UFE Model United Nations logo">
+  <div>© 2026 UFE Model United Nations</div>
+</footer>
+
+<script>
+  // Countdown to 10 December 2026 (local time)
+  var target = new Date(2026, 11, 10, 0, 0, 0).getTime();
+  var el = {d:document.getElementById('d'),h:document.getElementById('h'),m:document.getElementById('m'),s:document.getElementById('s')};
+  function pad(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var diff = target - Date.now();
+    if(diff < 0) diff = 0;
+    el.d.textContent = Math.floor(diff/864e5);
+    el.h.textContent = pad(Math.floor(diff%864e5/36e5));
+    el.m.textContent = pad(Math.floor(diff%36e5/6e4));
+    el.s.textContent = pad(Math.floor(diff%6e4/1e3));
+  }
+  tick(); setInterval(tick,1000);
+
+  // Some browsers block autoplay; retry on first touch
+  var v = document.getElementById('mv');
+  var p = v.play();
+  if(p && p.catch){ p.catch(function(){
+    document.addEventListener('click',function once(){ v.play(); document.removeEventListener('click',once); });
+  }); }
+</script>
+</body>
+</html>
